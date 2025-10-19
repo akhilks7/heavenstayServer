@@ -1,0 +1,55 @@
+{
+  "rooms": [
+    {
+      "id": "r101",
+      "roomType": "Standard Room",
+      "roomNumber": "101",
+      "price": "800",
+      "capacity": "2",
+      "amenities": "Free Wi-Fi, Air Conditioning, Flat-screen TV, Complimentary Breakfast",
+      "description": "A comfortable and modern room with all essential amenities for a relaxing stay.",
+      "image": "https://img.freepik.com/free-photo/interior-modern-comfortable-hotel-room_1232-1822.jpg?semt=ais_hybrid&w=740&q=80",
+      "status": "Available",
+      "bookingDetails": null
+    },
+    {
+      "id": "r102",
+      "roomType": "Executive Room",
+      "roomNumber": "102",
+      "price": "1400",
+      "capacity": "2",
+      "amenities": "Wi-Fi, King-size Bed, Mini Bar, Smart TV, Room Service",
+      "description": "Spacious and elegantly designed room with premium furnishings and business facilities.",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8GpZ1hSLfYYcM-txTowyJ-nfUMfSRq5Nxcg&s",
+      "status": "Available",
+      "bookingDetails": null
+    },
+    {
+      "id": "r103",
+      "roomType": "Family Suite",
+      "roomNumber": "103",
+      "price": "1200",
+      "capacity": "4",
+      "amenities": "Wi-Fi, 2 Double Beds, Balcony, Breakfast, Smart TV",
+      "description": "Perfect for families, featuring two large beds and a balcony with scenic views.",
+      "image": "https://media.istockphoto.com/id/174767532/photo/hotel-room.jpg?s=612x612&w=0&k=20&c=2BCNeFcX5PGzCxfZKXewhI_y2C9R7Jw_tzVYCXmRRCE=",
+      "status": "Available",
+      "bookingDetails": null
+    },
+    {
+      "id": "r104",
+      "roomType": "Ocean View Suite",
+      "roomNumber": "7",
+      "price": "2500",
+      "capacity": "2",
+      "amenities": "Wi-Fi, Ocean View, Jacuzzi, Balcony, Complimentary Breakfast",
+      "description": "A luxurious suite offering a panoramic ocean view, jacuzzi, and modern facilities.",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkxsK4dN1GJCAjsu_P-SScvIMoQFv88D7MjjRMEDeKmcm0bV2uV5X-26LoAEGQCWtWrtg&usqp=CAUhttps://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkxsK4dN1GJCAjsu_P-SScvIMoQFv88D7MjjRMEDeKmcm0bV2uV5X-26LoAEGQCWtWrtg&usqp=CAU",
+      "status": "Booked",
+      "bookingDetails": {
+        "startDate": "2025-10-10",
+        "endDate": "2025-10-23"
+      }
+    }
+  ]
+}
